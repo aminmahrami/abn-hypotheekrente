@@ -46016,5 +46016,517 @@
       }
     ],
     "scrappedAt": "2026-12-01T14:41:27.194Z"
+  },
+  {
+    "overbruggingskrediet": "4.75%",
+    "renteblad": "2026-12-11",
+    "overbruggingskredieten": [
+      {
+        "duration": 1,
+        "rate": "4.75%"
+      },
+      {
+        "duration": 12,
+        "rate": "5.03%"
+      }
+    ],
+    "periods": [
+      {
+        "duration": 1,
+        "inactive": false,
+        "type": "VARIABLE",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.1%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.15%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.3%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.45%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.55%"
+          }
+        ]
+      },
+      {
+        "duration": 6,
+        "inactive": true,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.8%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.85%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "5%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "5.15%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "5.25%"
+          }
+        ]
+      },
+      {
+        "duration": 12,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.04%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.19%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.24%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.25%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.27%"
+          }
+        ]
+      },
+      {
+        "duration": 24,
+        "inactive": false,
+        "reflectionPeriod": 24,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.04%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.19%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.24%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.25%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.27%"
+          }
+        ]
+      },
+      {
+        "duration": 36,
+        "inactive": false,
+        "reflectionPeriod": 24,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.04%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.19%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.24%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.25%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.27%"
+          }
+        ]
+      },
+      {
+        "duration": 60,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "3.97%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.12%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.17%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.18%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.2%"
+          }
+        ]
+      },
+      {
+        "duration": 72,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.3%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.31%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.32%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.33%"
+          }
+        ]
+      },
+      {
+        "duration": 84,
+        "inactive": false,
+        "reflectionPeriod": 24,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.3%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.31%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.32%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.33%"
+          }
+        ]
+      },
+      {
+        "duration": 120,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.01%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.3%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.32%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.33%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.34%"
+          }
+        ]
+      },
+      {
+        "duration": 144,
+        "inactive": false,
+        "reflectionPeriod": 24,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.18%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.44%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.45%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.46%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.47%"
+          }
+        ]
+      },
+      {
+        "duration": 180,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.25%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.46%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.57%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.71%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.78%"
+          }
+        ]
+      },
+      {
+        "duration": 204,
+        "inactive": false,
+        "reflectionPeriod": 24,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.38%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.51%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.62%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.76%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.83%"
+          }
+        ]
+      },
+      {
+        "duration": 240,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.4%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.58%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.67%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.77%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.86%"
+          }
+        ]
+      },
+      {
+        "duration": 360,
+        "inactive": false,
+        "type": "FIXED",
+        "rates": [
+          {
+            "type": "NHG",
+            "value": "4.67%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": "≤65%",
+            "type": "LTV",
+            "value": "4.78%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">65%-≤85%",
+            "type": "LTV",
+            "value": "4.85%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">85%-≤90%",
+            "type": "LTV",
+            "value": "4.92%"
+          },
+          {
+            "$type": "ltv",
+            "ltv": ">90%",
+            "type": "LTV",
+            "value": "4.98%"
+          }
+        ]
+      }
+    ],
+    "scrappedAt": "2026-12-11T13:56:33.511Z"
   }
 ]
